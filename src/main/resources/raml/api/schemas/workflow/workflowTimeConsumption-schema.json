@@ -13,27 +13,10 @@
   ],
   "properties": {
     "statistics": {
-        "type": "object",
-        "javaType": "com.sos.joc.model.workflow.WorkflowTimeStatistics",
-        "additionalProperties": false,
-        "required": [
-            "count"
-        ],
-        "description": "Unit of max, min, average is seconds",
-        "properties": {
-            "count": {
-                "$ref": "../common/nonNegativeLong-schema.json"
-            },
-            "max": {
-                "type": "number"
-            },
-            "min": {
-                "type": "number"
-            },
-            "average": {
-                "type": "number"
-            }    
-        }
+        "$ref": "workflowTimeStatistics-schema.json"
+    },
+    "cycleStatistics": {
+        "$ref": "workflowTimeStatistics-schema.json"
     }
   },
   "additionalProperties": false
