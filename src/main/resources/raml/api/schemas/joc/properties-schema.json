@@ -150,6 +150,19 @@
           "$ref": "../common/nonNegativeInteger-schema.json"
       }
     },
+    "certificates": {
+      "javaType": "com.sos.joc.model.CertificateProperties",
+      "type": "object",
+      "properties": {
+        "sslCertificateExpiration": {
+            "$ref": "../common/nonNegativeInteger-schema.json"
+        },
+        "signingCertificateExpiration": {
+            "$ref": "../common/nonNegativeInteger-schema.json"
+        }
+      },
+      "additionalProperties": false
+    },
     "enableLinkChecker": {
       "type": "boolean",
       "default": false
